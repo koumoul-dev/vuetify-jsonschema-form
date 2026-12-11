@@ -1,10 +1,11 @@
 // Audience measurement of the published documentation, without cookies nor personal data.
-// Only on github.io: local and preview builds are not tracked.
+// Only on the published site: local builds, previews and the sites of forks are not tracked.
 const trackerBase = 'https://stats.koumoul.com/'
 const siteId = '16'
+const host = 'koumoul-dev.github.io'
 
 export default defineNuxtPlugin(() => {
-  if (!window.location.hostname.endsWith('.github.io')) return
+  if (window.location.hostname !== host) return
   // matomo.js replaces the queue with its tracker once loaded: always read it from window
   const w = window as unknown as { _paq?: { push: (args: unknown[]) => void } }
   const paq = (...args: unknown[]) => (w._paq ??= []).push(args)
