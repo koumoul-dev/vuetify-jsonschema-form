@@ -38,13 +38,13 @@
   },
   "peerDependencies": {
     "@koumoul/vjsf": "^4.0.0",
-    "vue": "^3.4.2",
+    "vue": "^3.5.47",
     "vuetify": "^4.1.0"
   },
   "devDependencies": {
     "@koumoul/vjsf": ">=3.3.3",
     "vitest": "^5.0.0",
-    "vue": "^3.4.2",
+    "vue": "^3.5.47",
     "vue-tsc": "^3.2.2"
   },
   "dependencies": {
