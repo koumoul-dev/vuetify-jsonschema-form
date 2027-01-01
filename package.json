@@ -8,7 +8,8 @@
     "dev-zellij": "zellij --layout .zellij.kdl",
     "publish:master": "npm -w doc run build:master && gh-pages-multi deploy -v -s doc/.output/public -t master && dotenv -- sh -c 'sleep 30 &&curl -X POST \"$MASTER_WEBHOOK\"'",
     "publish:latest": "npm -w doc run build:latest && gh-pages-multi deploy -v -s doc/.output/public -t latest && dotenv -- sh -c 'sleep 30 &&curl -X POST \"$LATEST_WEBHOOK\"'",
-    "prepare": "husky && npx relative-deps"
+    "prepare": "husky && npx relative-deps",
+    "audit:mcp": "npx --yes agent-config-guard@0.1.2 scan .mcp.json"
   },
   "repository": {
     "type": "git",
