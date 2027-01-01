@@ -3,7 +3,10 @@
     "chrome-devtools-mcp@latest": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "chrome-devtools-mcp@latest"],
+      "args": [
+        "-y",
+        "chrome-devtools-mcp@1.17.0"
+      ],
       "disabled": true
     }
   }
